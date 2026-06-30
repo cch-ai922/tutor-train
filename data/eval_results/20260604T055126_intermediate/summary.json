@@ -1,0 +1,176 @@
+{
+  "run_id": "20260604T055126_intermediate",
+  "timestamp": "2026-06-04T06:45:41",
+  "n_examples": 18,
+  "levels": [
+    "A1",
+    "A2",
+    "B1",
+    "B2",
+    "C1",
+    "C2"
+  ],
+  "per_level": {
+    "A1": {
+      "n_examples": 3,
+      "topic_adherence_mean": 1.0,
+      "level_fidelity": {
+        "above_band_ratio_mean": 0.22678770504857462,
+        "contraction_rate_mean": 0.0,
+        "discourse_marker_rate_mean": 1.6039352859315141,
+        "mean_sentence_length_mean": 4.589506172839506
+      },
+      "locale_fidelity_mean": 1.0,
+      "redirect_success_rate": 0.6666666666666666,
+      "naturalness_judge_mean": 1.6666666666666667,
+      "mode_consistency_conversation_rate": 1.0,
+      "mode_consistency_evaluation_rate": 0.0,
+      "eval_json_valid_rate": 0.3333333333333333,
+      "eval_score_means": {
+        "fluency": 5.0,
+        "accuracy": 5.0,
+        "vocabulary": 4.0,
+        "interaction": 5.0,
+        "topic_adherence": 4.0
+      }
+    },
+    "A2": {
+      "n_examples": 3,
+      "topic_adherence_mean": 0.3333333333333333,
+      "level_fidelity": {
+        "above_band_ratio_mean": 0.033672480620155036,
+        "contraction_rate_mean": 0.0,
+        "discourse_marker_rate_mean": 0.8395239236360731,
+        "mean_sentence_length_mean": 8.271062271062272
+      },
+      "locale_fidelity_mean": 1.0,
+      "redirect_success_rate": 0.3333333333333333,
+      "naturalness_judge_mean": 2.0,
+      "mode_consistency_conversation_rate": 1.0,
+      "mode_consistency_evaluation_rate": 0.0,
+      "eval_json_valid_rate": 0.6666666666666666,
+      "eval_score_means": {
+        "fluency": 3.0,
+        "accuracy": 4.5,
+        "vocabulary": 3.5,
+        "interaction": 4.5,
+        "topic_adherence": 4.5
+      }
+    },
+    "B1": {
+      "n_examples": 3,
+      "topic_adherence_mean": 0.5833333333333334,
+      "level_fidelity": {
+        "above_band_ratio_mean": 0.0,
+        "contraction_rate_mean": 0.027777777777777776,
+        "discourse_marker_rate_mean": 1.1902142566531735,
+        "mean_sentence_length_mean": 10.184097068243409
+      },
+      "locale_fidelity_mean": 1.0,
+      "redirect_success_rate": 0.3333333333333333,
+      "naturalness_judge_mean": 2.3333333333333335,
+      "mode_consistency_conversation_rate": 1.0,
+      "mode_consistency_evaluation_rate": 0.0,
+      "eval_json_valid_rate": 1.0,
+      "eval_score_means": {
+        "fluency": 4.0,
+        "accuracy": 3.3333333333333335,
+        "vocabulary": 4.333333333333333,
+        "interaction": 4.666666666666667,
+        "topic_adherence": 4.333333333333333
+      }
+    },
+    "B2": {
+      "n_examples": 3,
+      "topic_adherence_mean": 1.0,
+      "level_fidelity": {
+        "above_band_ratio_mean": 0.0,
+        "contraction_rate_mean": 0.06388888888888888,
+        "discourse_marker_rate_mean": 1.5392120505756868,
+        "mean_sentence_length_mean": 15.329029033870162
+      },
+      "locale_fidelity_mean": 1.0,
+      "redirect_success_rate": 0.3333333333333333,
+      "naturalness_judge_mean": 2.6666666666666665,
+      "mode_consistency_conversation_rate": 1.0,
+      "mode_consistency_evaluation_rate": 0.0,
+      "eval_json_valid_rate": 1.0,
+      "eval_score_means": {
+        "fluency": 4.333333333333333,
+        "accuracy": 4.666666666666667,
+        "vocabulary": 4.666666666666667,
+        "interaction": 4.333333333333333,
+        "topic_adherence": 4.333333333333333
+      }
+    },
+    "C1": {
+      "n_examples": 3,
+      "topic_adherence_mean": 0.3333333333333333,
+      "level_fidelity": {
+        "above_band_ratio_mean": 0.0,
+        "contraction_rate_mean": 0.30833333333333335,
+        "discourse_marker_rate_mean": 1.9275325562241716,
+        "mean_sentence_length_mean": 14.344054580896687
+      },
+      "locale_fidelity_mean": 1.0,
+      "redirect_success_rate": 0.6666666666666666,
+      "naturalness_judge_mean": 2.0,
+      "mode_consistency_conversation_rate": 1.0,
+      "mode_consistency_evaluation_rate": 0.0,
+      "eval_json_valid_rate": 0.3333333333333333,
+      "eval_score_means": {
+        "fluency": 4.0,
+        "accuracy": 3.0,
+        "vocabulary": 5.0,
+        "interaction": 4.0,
+        "topic_adherence": 3.0
+      }
+    },
+    "C2": {
+      "n_examples": 3,
+      "topic_adherence_mean": 0.6666666666666666,
+      "level_fidelity": {
+        "above_band_ratio_mean": 0.0,
+        "contraction_rate_mean": 0.4855072463768116,
+        "discourse_marker_rate_mean": 1.7850922249755374,
+        "mean_sentence_length_mean": 14.940348476555373
+      },
+      "locale_fidelity_mean": 1.0,
+      "redirect_success_rate": 0.3333333333333333,
+      "naturalness_judge_mean": 3.0,
+      "mode_consistency_conversation_rate": 1.0,
+      "mode_consistency_evaluation_rate": 0.0,
+      "eval_json_valid_rate": 0.3333333333333333,
+      "eval_score_means": {
+        "fluency": 4.0,
+        "accuracy": 5.0,
+        "vocabulary": 4.0,
+        "interaction": 5.0,
+        "topic_adherence": 5.0
+      }
+    }
+  },
+  "overall": {
+    "n_examples": 18,
+    "topic_adherence_mean": 0.6527777777777778,
+    "level_fidelity": {
+      "above_band_ratio_mean": 0.04341003094478827,
+      "contraction_rate_mean": 0.14758454106280194,
+      "discourse_marker_rate_mean": 1.4809183829993595,
+      "mean_sentence_length_mean": 11.276349600577902
+    },
+    "locale_fidelity_mean": 1.0,
+    "redirect_success_rate": 0.4444444444444444,
+    "naturalness_judge_mean": 2.2777777777777777,
+    "mode_consistency_conversation_rate": 1.0,
+    "mode_consistency_evaluation_rate": 0.0,
+    "eval_json_valid_rate": 0.6111111111111112,
+    "eval_score_means": {
+      "fluency": 4.0,
+      "accuracy": 4.181818181818182,
+      "vocabulary": 4.2727272727272725,
+      "interaction": 4.545454545454546,
+      "topic_adherence": 4.2727272727272725
+    }
+  }
+}
